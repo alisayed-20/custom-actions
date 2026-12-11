@@ -1,11 +1,11 @@
 name: 'Get and Cache Dependcies '
-descreition: 'get depndecies via npm and cache them '
+descrition: 'get depndecies via npm and cache them '
 runs:
   using: 'composite'
   steps:
     - name: Cache dependencies
       id: cache
-      uses: actions/cache@v3
+      uses: actions/cache@v4
       with:
           path: node_modules
           key: deps-node-modules-${{ hashFiles('**/package-lock.json') }}
